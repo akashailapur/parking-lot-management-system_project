@@ -1,4 +1,4 @@
-# parking-lot-management-system_project
+
 # Parking Lot Management System
 
 ## Project Description
